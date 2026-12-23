@@ -13,7 +13,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extrair projeto do ZIP
-        run: unzip -o BasikePostPhoto_APK_Pronto.zip
+        run: unzip -o "$(ls -t *.zip | head -n 1)"
+           
 
       - name: Configurar Java 17
         uses: actions/setup-java@v4
